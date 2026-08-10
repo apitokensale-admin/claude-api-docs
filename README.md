@@ -39,6 +39,7 @@ Wire the API into Cursor, VS Code, Claude Code and SDKs.
 - [Set Up Claude Code with an API Key](./claude-code-api-key.md) — Configure Claude Code with an apiToken.sale key in two environment variables and run every Claude model on prepaid balance at up to 80% off.
 - [Free VS Code AI Agents with Claude](./vscode-ai-agents-one-prompt.md) — Set up free VS Code agents like Cline and Roo Code with an apiToken.sale Claude key — no Cursor Pro needed. One endpoint, every Claude model, at a discount.
 - [Securing Your Claude API Key](./claude-api-key-security.md) — How to protect a Claude API key on apiToken.sale with a lifetime spending limit, optional expiration, separate named keys, prompt revocation, and safe secret storage.
+- [Use Codex CLI with apiToken.sale](./codex-cli-setup.md) — Run OpenAI's Codex CLI on an apiToken.sale key: a separate Responses API profile, the GPT model IDs to pass, supported CLI versions, and what happens to Codex's hosted web search.
 
 ## Compare
 
